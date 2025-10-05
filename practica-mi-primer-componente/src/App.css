@@ -1,0 +1,82 @@
+body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+.pelicula {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+.pelicula_titulo {
+  color: rgb(49, 156, 49);
+  text-align: left;
+}
+.pelicula_info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.pelicula_cartelera img{
+  width: 280px;
+  border-radius: 8px;
+  display: block;
+}
+.pelicula_resumen {
+  flex: 1;
+  text-align: justify;
+}
+.elenco {
+  margin-top: 40px;
+  width: 100%;
+  text-align: left;
+  display: block;
+}
+.elenco .persona {
+  margin-left: 0;
+}
+.grupo_personas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.persona {
+  width: auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background-color: #fafafa;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+  margin-top: 16px;
+}
+
+.persona img {
+  flex: 0 0 110px;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+.persona_contenido {
+  margin: 0 0 6px 0;
+}
+
+.persona.actor {
+  border: 2px solid #4caf50;
+}
+
+.persona.director {
+  border: 2px solid #2196f3;
+}
